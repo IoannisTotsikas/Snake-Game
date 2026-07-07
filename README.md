@@ -23,3 +23,6 @@ ___________________
 Screenshots:
 
 <img width="773" height="809" alt="Screenshot 2026-07-07 204535" src="https://github.com/user-attachments/assets/8fc3c55d-fbae-4baf-8863-db2141a5005c" />
+
+<img width="776" height="812" alt="Screenshot 2026-07-07 204831" src="https://github.com/user-attachments/assets/60d489af-fcf9-44a1-a2c9-a034418e58c6" />
+
