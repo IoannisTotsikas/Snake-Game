@@ -9,6 +9,7 @@ Features:
 - Score tracking
 - Collision detection
 - Game over system
+- Replay Functionality
 
 Controls:
 ___________________
@@ -18,7 +19,6 @@ ___________________
 | ↓   | Move Down |
 | ←   | Move Left |
 | →   | Move Right|
-|_________________|
 
 Screenshots:
 
